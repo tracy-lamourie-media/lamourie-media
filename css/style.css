@@ -58,7 +58,8 @@ body {
   padding: 14px 20px;
   margin: 10px 0;
   font-weight: bold;
-  font-size: 40px;
+
+  font-size: 25px;
   font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 }
 
@@ -74,4 +75,8 @@ body {
   margin-right: 10px;
   vertical-align: middle;
   border-radius: 4px;
+}
+.page-headers {
+  font-family: "swoopy.ttf", cursive;
+  font-size: 75px; 
 }
