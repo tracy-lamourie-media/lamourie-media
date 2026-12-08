@@ -21,6 +21,8 @@ body {
     white-space: nowrap;
     font-size: clamp(40px, 9vw, 100px);
     line-height: 1.7;
+    padding-top: 30px;
+    text-shadow: red;
 
 }
 
